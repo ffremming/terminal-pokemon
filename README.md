@@ -1,28 +1,23 @@
 # Terminal Pokémon
 
-Et tekstbasert Pokémon-inspirert spill som kjøres i terminalen. Skrevet i Python.
+A Pokémon-inspired exploration game for the terminal. Python 3.
 
-![Skjermbilde](screenshot.png)
+![Screenshot](screenshot.png)
 
-## Om prosjektet
+First-year university project (UiO, Informatics).
 
-Dette er et hobbyprosjekt jeg skrev i 1. klasse på informatikk ved Universitetet i Oslo. Det var en av mine første erfaringer med å bygge et større objektorientert program fra bunnen av — målet var å lage en åpen "verden" du kan utforske i terminalen, med tilfeldige Pokémon-møter inspirert av de originale Game Boy-spillene.
-
-## Hva den gjør
-
-- Genererer en 100×100 prosedyregenerert verden med gress, steiner, hus og pokeballer
-- Spilleren utforsker verden, plukker opp gjenstander og kan gå inn i hus
-- Tilfeldige Pokémon-møter i høyt gress med ASCII-art kampskjerm
-- 151 unike Pokémon (Gen 1) lastet fra `pokemon.txt`
-- Kommandoer: `h`/`v`/`o`/`n` for retning, `b` for bag
-
-## Kjøring
+## Run
 
 ```bash
-pip install colorama consoledraw
-python rutenett.py
+pip install colorama
+python main.py
 ```
 
-## Stack
+## Controls
 
-Python 3, `colorama` (farger i terminal), `consoledraw` (lerret-rendering).
+| Key | Action |
+|-----|--------|
+| `h` / `v` / `o` / `n` | right / left / up / down |
+| `b` | open bag |
+
+Walk through tall grass to encounter wild pokemon (Gen 1, loaded from `pokemon.txt`). Pick up pokeballs scattered around the world. Houses scatter the map too.

@@ -1,83 +1,73 @@
 from random import randint
 
+
 class Pokemon:
-    def __init__ (self,navn,angrep,angrep2,HP,Att,Def,S_Att,S_Def,Spd,pokedex,lvl,):
-        self.navn = navn
-        self.angrep = angrep
-        self.angrep1_antall = 15
-        self.angrep2 = angrep2
-        self.angrep2_antall = 5
-        self.HP = HP
-        self.Att = Att
-        self.Def = Def
-        self.S_Att = S_Att
-        self.S_Def = S_Def
-        self.Spd = Spd
+    def __init__(self, name, move_1, move_2, hp, attack, defense, sp_attack, sp_defense, speed, pokedex, lvl):
+        self.name = name
+        self.move_1 = move_1
+        self.move_1_uses = 15
+        self.move_2 = move_2
+        self.move_2_uses = 5
+        self.hp = hp
+        self.attack = attack
+        self.defense = defense
+        self.sp_attack = sp_attack
+        self.sp_defense = sp_defense
+        self.speed = speed
         self.pokedex = pokedex
         self.lvl = lvl
-        self.aktuell_HP = self.HP/100 * self.lvl
+        self.current_hp = self.hp / 100 * self.lvl
 
-    def hent_Spd(self):
-        return self.Spd
+    def get_speed(self):
+        return self.speed
 
-    def hent_antall_angrep(self,verdi):
-        if verdi == 1:
-            return self.angrep1_antall
-        else:
-            return self.angrep2_antall
+    def get_move_uses(self, slot):
+        return self.move_1_uses if slot == 1 else self.move_2_uses
 
-    def hent_HP(self):
-        return float(self.HP/100 * self.lvl)
+    def get_hp(self):
+        return float(self.hp / 100 * self.lvl)
 
-    def endre_liv(self,verdi):
-        self.aktuell_HP += verdi
+    def change_hp(self, delta):
+        self.current_hp += delta
 
+    def get_current_hp(self):
+        return float(self.current_hp)
 
-    def hent_aktuell_HP(self):
-        return float(self.aktuell_HP)
-        
-    def hent_Att(self):
-        print(self.Att /100 * self.lvl)
-        return self.Att /100 * self.lvl
-        
+    def get_attack(self):
+        return self.attack / 100 * self.lvl
 
-    def hent_angrep_1 ( self):
-        return self.angrep
+    def get_move_1(self):
+        return self.move_1
 
-    def hent_angrep_2 ( self):
-        return self.angrep2
+    def get_move_2(self):
+        return self.move_2
 
-    def endre_angrep_1(self,nytt):
-        self.angrep = nytt
+    def set_move_1(self, move):
+        self.move_1 = move
 
-    def endre_angrep_2(self,nytt):
-        self.angrep2 = nytt
+    def set_move_2(self, move):
+        self.move_2 = move
 
-
-    def tilfeldig_angrep(self):
-        verdi = randint(0,1)
-        if verdi == 1:
-            if randint(0,2)!= 0:
-                print(f"{self} bruker {self.angrep2}!")
-                return self.hent_Att() * 1.5
-            else:
-                print(self.navn + " bomma!")
-        else:
-             return self.hent_Att()
+    def random_attack(self):
+        if randint(0, 1) == 1:
+            if randint(0, 2) != 0:
+                print(f"{self} uses {self.move_2}!")
+                return self.get_attack() * 1.5
+            print(f"{self.name} missed!")
+            return 0
+        return self.get_attack()
 
     def __str__(self):
-        return self.navn
+        return self.name
 
-    def hent_pokedex(self):
+    def get_pokedex(self):
         return self.pokedex
 
-    def hent_navn(self):
-        return self.navn
+    def get_name(self):
+        return self.name
 
-    def hent_lvl(self):
+    def get_lvl(self):
         return self.lvl
 
-    def xp(self):
+    def gain_xp(self):
         self.lvl += 1
-
-    
