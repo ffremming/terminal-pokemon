@@ -1,0 +1,604 @@
+#001	
+
+Bulbasaur	 	Overgrow
+Chlorophyll	45	49	49	65	65	45
+#002	
+
+Ivysaur	 	Overgrow
+Chlorophyll	60	62	63	80	80	60
+#003	
+
+Venusaur	 	Overgrow
+Chlorophyll	80	82	83	100	100	80
+#004	
+
+Charmander		Blaze
+Solar_Power	39	52	43	60	50	65
+#005	
+
+Charmeleon		Blaze
+Solar_Power	58	64	58	80	65	80
+#006	
+
+Charizard	 	Blaze
+Solar_Power	78	84	78	109	85	100
+#007	
+
+Squirtle		Torrent
+Rain_Dish	44	48	65	50	64	43
+#008	
+
+Wartortle		Torrent
+Rain_Dish	59	63	80	65	80	58
+#009	
+
+Blastoise		Torrent
+Rain_Dish	79	83	100	85	105	78
+#010	
+
+Caterpie		Shield_Dust
+Run_Away	45	30	35	20	20	45
+#011	
+
+Metapod		Shed Skin
+nothing	50  20	55	25	25	30
+#012	
+
+Butterfree	 	Compoundeyes
+Tinted_Lens	60	45	50	90	80	70
+#013	
+
+Weedle	 	Shield Dust
+Run_Away	40	35	30	20	20	50
+#014	
+
+Kakuna	 	Shed Skin	
+kakatack    45	25	50	25	25	35
+#015	
+
+Beedrill	 	Swarm
+Sniper	65	90	40	45	80	75
+#016	
+
+Pidgey	 	Keen_Eye
+Big_Pecks	40	45	40	35	35	56
+#017	
+
+Pidgeotto	 	Keen_Eye
+Big_Pecks	63	60	55	50	50	71
+#018	
+
+Pidgeot	 	Keen_Eye
+Big_Pecks	83	80	75	70	70	101
+#019	
+
+Rattata		Run_Away
+Hustle	30	56	35	25	35	72
+#020	
+
+Raticate		Run_Away
+Hustle	55	81	60	50	70	97
+#021	
+
+Spearow	 	Keen_Eye
+Sniper	40	60	30	31	31	70
+#022	
+
+Fearow	 	Keen_Eye
+Sniper	65	90	65	61	61	100
+#023	
+
+Ekans		Intimidate
+Unnerve	35	60	44	40	54	55
+#024	
+
+Arbok		Intimidate
+Unnerve	60	95	69	65	79	80
+#025	
+
+Pikachu		Static
+Lightning_Rod	35	55	40	50	50	90
+#026	
+
+Raichu		Static
+Lightning_Rod	60	90	55	90	80	110
+#027	
+
+Sandshrew		Sand_Veil
+Sand_Rush	50	75	85	20	30	40
+#028	
+
+Sandslash		Sand_Veil
+Sand_Rush	75	100	110	45	55	65
+#029	
+
+Nidoran♀		Poison_Point
+Hustle	55	47	52	40	40	41
+#030	
+
+Nidorina		Poison_Point
+Hustle	70	62	67	55	55	56
+#031	
+
+Nidoqueen	 	Poison_Point
+Sheer_Force	90	92	87	75	85	76
+#032	
+
+Nidoran♂		Poison_Point
+Hustle	46	57	40	40	40	50
+#033	
+
+Nidorino		Poison_Point
+Hustle	61	72	57	55	55	65
+#034	
+
+Nidoking	 	Poison_Point
+Sheer_Force	81	102	77	85	75	85
+#035	
+
+Clefairy		Cute_Charm
+Friend_Guard	70	45	48	60	65	35
+#036	
+
+Clefable		Cute_Charm
+Unaware 95  70	73	95	90	60
+#037	
+
+Vulpix		Flash_Fire
+Drought	38	41	40	50	65	65
+#038	
+
+Ninetales		Flash_Fire
+Drought	73	76	75	81	100	100
+#039	
+
+Jigglypuff	 	Cute_Charm
+Friend_Guard	115	45	20	45	25	20
+#040	
+
+Wigglytuff	 	Cute_Charm
+Frisk	140	70	45	85	50	45
+#041	
+
+Zubat	 	Inner_Focus
+Infiltrator	40	45	35	30	40	55
+#042	
+
+Golbat	 	Inner_Focus
+Infiltrator	75	80	70	65	75	90
+#043	
+
+Oddish	 	Chlorophyll
+Run_Away	45	50	55	75	65	30
+#044	
+
+Gloom	 	Chlorophyll
+Stench	60	65	70	85	75	40
+#045	
+
+Vileplume	 	Chlorophyll
+Effect_Spore	75	80	85	110	90	50
+#046	
+
+Paras	 	Effect_Spore
+Damp	35	70	55	45	55	25
+#047	
+
+Parasect	 	Effect_Spore
+Damp	60	95	80	60	80	30
+#048	
+
+Venonat	 	Compoundeyes
+Run_Away	60	55	50	40	55	45
+#049	
+
+Venomoth	 	Shield_Dust
+Wonder_Skin	70	65	60	90	75	90
+#050	
+
+Diglett		Sand_Veil
+Sand_Force	10	55	25	35	45	95
+#051	
+
+Dugtrio		SandVeil
+Sand_Force	35	100	50	50	70	120
+#052	
+
+Meowth		Pickup
+Unnerve	40	45	35	40	40	90
+#053	
+
+Persian		Limber
+Unnerve	65	70	60	65	65	115
+#054	
+
+Psyduck		Damp
+Swift_Swim	50	52	48	65	50	55
+#055	
+
+Golduck		Damp
+Swift_Swim	80	82	78	95	80	85
+#056	
+
+Mankey		Vital_Spirit
+Defiant 40	80	35	35	45	70
+#057	
+
+Primeape		Vital Spirit
+Defiant	65	105	60	60	70	95
+#058	
+
+Growlithe		Intimidate
+Justified	55	70	45	70	50	60
+#059	
+
+Arcanine		Intimidate
+Justified	90	110	80	100	80	95
+#060	
+
+Poliwag		Water_Absorb
+Swift_Swim	40	50	40	40	40	90
+#061	
+
+Poliwhirl		Water_Absorb
+Swift_Swim	65	65	65	50	50	90
+#062	
+
+Poliwrath	 	Water_Absorb
+Swift_Swim	90	95	95	70	90	70
+#063	
+
+Abra		Synchronize
+Magic_Guard	25	20	15	105	55	90
+#064	
+
+Kadabra		Synchronize
+Magic_Guard	40	35	30	120	70	105
+#065	
+
+Alakazam		Synchronize
+Magic_Guard	55	50	45	135	95	120
+#066	
+
+Machop		Guts
+Steadfast	70	80	50	35	35	35
+#067	
+
+Machoke		Guts
+Steadfast	80	100	70	50	60	45
+#068	
+
+Machamp		Guts
+Steadfast	90	130	80	65	85	55
+#069	
+
+Bellsprout	 	Chlorophyll
+Gluttony	50	75	35	70	30	40
+#070	
+
+Weepinbell	 	Chlorophyll
+Gluttony	65	90	50	85	45	55
+#071	
+
+Victreebel	 	Chlorophyll
+Gluttony	80	105	65	100	70	70
+#072	
+
+Tentacool	 	Clear_Body
+Rain_Dish	40	40	35	50	100	70
+#073	
+
+Tentacruel	 	Clear Body
+Rain_Dish	80	70	65	80	120	100
+#074	
+
+Geodude	 	Rock Head
+Sand_Veil	40	80	100	30	30	20
+#075	
+
+Graveler	 	Rock Head
+Sand_Veil	55	95	115	45	45	35
+#076	
+
+Golem	 	Rock_Head
+Sand_Veil	80	120	130	55	65	45
+#077	
+
+Ponyta		Run_Away
+Flame_Body	50	85	55	65	65	90
+#078	
+
+Rapidash		Run_Away
+Flame_Body	65	100	70	80	80	105
+#079	
+
+Slowpoke	 	Oblivious
+Regenerator	90	65	65	40	40	15
+#080	
+
+Slowbro	 	Oblivious
+Regenerator	95	75	110	100	80	30
+#081	
+
+Magnemite	 	Magnet_Pull
+Analytic	25	35	70	95	55	45
+#082	
+
+Magneton	 	Magnet_Pull
+Analytic	50	60	95	120	70	70
+#083	
+
+Farfetch'd	 	Keen_Eye
+Defiant	52	90	55	58	62	60
+#084	
+
+Doduo	 	Run_Away
+Tangled_Feet	35	85	45	35	35	75
+#085	
+
+Dodrio	 	Run_Away
+Tangled_Feet	60	110	70	60	60	110
+#086	
+
+Seel		Thick_Fat
+Ice_Body	65	45	55	45	70	45
+#087	
+
+Dewgong	 	Thick_Fat
+Ice_Body	90	70	80	70	95	70
+#088	
+
+Grimer		Stench
+Poison_Touch	80	80	50	40	50	25
+#089	
+
+Muk		Stench
+Poison_Touch	105	105	75	65	100	50
+#090	
+
+Shellder		Shell_Armor
+Overcoat	30	65	100	45	25	40
+#091	
+
+Cloyster	 	Shell_Armor
+Overcoat	50	95	180	85	45	70
+#092	
+
+Gastly	 	sppok
+Levitate	30	35	30	100	35	80
+#093	
+
+Haunter	 	haunt
+Levitate	45	50	45	115	55	95
+#094	
+
+Gengar      taunt
+Cursed_Body	60	65	60	130	75	110
+#095	
+
+Onix	 	Rock_Head
+Weak_Armor	35	45	160	30	45	70
+#096	
+
+Drowzee		Insomnia
+Inner_Focus	60	48	45	43	90	42
+#097	
+
+Hypno		Insomnia
+Inner_Focus	85	73	70	73	115	67
+#098	
+
+Krabby		Hyper_Cutter
+Sheer_Force	30	105	90	25	25	50
+#099	
+
+Kingler		Hyper_Cutter
+Sheer_Force	55	130	115	50	50	75
+#100	
+
+Voltorb		Soundproof
+Aftermath	40	30	50	55	55	100
+#101	
+
+Electrode		Soundproof
+Aftermath	60	50	70	80	80	150
+#102	
+
+Exeggcute	 	Chlorophyll
+Harvest	60	40	80	60	45	40
+#103	
+
+Exeggutor	 	Chlorophyll
+Harvest	95	95	85	125	75	55
+#104	
+
+Cubone		Rock_Head
+Battle_Armor	50	50	95	40	50	35
+#105	
+
+Marowak		Rock_Head
+Battle_Armor	60	80	110	50	80	45
+#106	
+
+Hitmonlee		Limber
+Unburden	50	120	53	35	110	87
+#107	
+
+Hitmonchan		Keen_Eye
+Inner_Focus	50	105	79	35	110	76
+#108	
+
+Lickitung		Own_Tempo
+Cloud_Nine	90	55	75	60	75	30
+#109	
+
+Koffing		Levitate
+Stench	40	65	95	60	45	35
+#110	
+
+Weezing		Levitate
+Stench	65	90	120	85	70	60
+#111	
+
+Rhyhorn	 	Lightning_Rod
+Reckless	80	85	95	30	30	25
+#112	
+
+Rhydon	 	Lightning_Rod
+Reckless	105	130	120	45	45	40
+#113	
+
+Chansey		Natural_Cure
+Healer	250	5	5	35	105	50
+#114	
+
+Tangela		Chlorophyll
+Regenerator	65	55	115	100	40	60
+#115	
+
+Kangaskhan		Early_Bird
+Inner_Focus	105	95	80	40	80	90
+#116	
+
+Horsea		Swift_Swim
+Damp	30	40	70	70	25	60
+#117	
+
+Seadra		Poison_Point
+Damp	55	65	95	95	45	85
+#118	
+
+Goldeen		Swift_Swim
+Lightning_Rod	45	67	60	35	50	63
+#119	
+
+Seaking		Swift_Swim
+Lightning_Rod	80	92	65	65	80	68
+#120	
+
+Staryu		Illuminate
+Analytic	30	45	55	70	55	85
+#121	
+
+Starmie	 	Illuminate
+Analytic	60	75	85	100	85	115
+#122	
+
+Mr.Mime	 	Soundproof
+Technician	40	45	65	100	120	90
+#123	
+
+Scyther	 	Swarm
+Steadfast	70	110	80	55	80	105
+#124	
+
+Jynx	 	Oblivious
+Dry_Skin	65	50	35	115	95	95
+#125	
+
+Electabuzz		Static
+Vital_Spirit	65	83	57	95	85	105
+#126	
+
+Magmar		Flame_Body
+Vital_Spirit	65	95	57	100	85	93
+#127	
+
+Pinsir		Hyper_Cutter
+Moxie	65	125	100	55	70	85
+#128	
+
+Tauros		Intimidate
+Sheer_Force	75	100	95	40	70	110
+#129	
+
+Magikarp		Swift_Swim
+Rattled	20	10	55	15	20	80
+#130	
+
+Gyarados	 	Intimidate
+Moxie	95	125	79	60	100	81
+#131	
+
+Lapras	 	Water_Absorb
+Hydration	130	85	80	85	95	60
+#132	
+
+Ditto		Limber
+Imposter	48	48	48	48	48	48
+#133	
+
+Eevee		Run_Away
+Anticipation	55	55	50	45	65	55
+#134	
+
+Vaporeon		Water_Absorb
+Hydration	130	65	60	110	95	65
+#135	
+
+Jolteon		Volt_Absorb
+Quick_Feet	65	65	60	110	95	130
+#136	
+
+Flareon		Flash_Fire
+Guts	65	130	60	95	110	65
+#137	
+
+Porygon		Trace
+Analytic	65	60	70	85	75	40
+#138	
+
+Omanyte	 	Swift_Swim
+Weak_Armor	35	40	100	90	55	35
+#139	
+
+Omastar	 	Swift_Swim
+Weak_Armor	70	60	125	115	70	55
+#140	
+
+Kabuto	 	Swift_Swim
+Weak_Armor	30	80	90	55	45	55
+#141	
+
+Kabutops	 	Swift_Swim
+Weak_Armor	60	115	105	65	70	80
+#142	
+
+Aerodactyl	 	Rock_Head
+Unnerve	80	105	65	60	75	130
+#143	
+
+Snorlax		body_slam
+sleep	160	110	65	65	110	30
+#144	
+
+Articuno	 	Pressure
+Snow_Cloak	90	85	100	95	125	85
+#145	
+
+Zapdos	 	Pressure
+Static	90	90	85	125	90	100
+#146	
+
+Moltres	 	Pressure
+Flame_Body	90	100	90	125	85	90
+#147	
+
+Dratini		Shed_Skin
+Marvel_Scale	41	64	45	50	50	50
+#148	
+
+Dragonair		Shed_Skin
+Marvel_Scale	61	84	65	70	70	70
+#149	
+
+Dragonite	 	Inner_Focus
+Multiscale	91	134	95	100	100	80
+#150	
+
+Mewtwo		Pressure
+Unnerve	106	110	90	154	90	130
+#151	
+
+Mew		Synchronize	
+hyonisis    100	100	100	100	100	100
